@@ -9,5 +9,5 @@ There are essentially three features in uperm.
 2. Generating a list of these permutations of N elements via L pairwise swaps via
     uperm::get_all_unique_permutations<N,L>();
 
-3. Evaluation of a particular list of swaps (index_permutation_list) via
+3. Evaluation of a particular list of swaps (index_permutation_list) via:  
     uperm::execute_permutation<input_class_type,L>(index_permutation_list&, input_class&);
